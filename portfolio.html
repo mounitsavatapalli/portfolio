@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Mouni</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background:black;
+      color:white;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background:black;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      border-bottom: 1px solid #ddd;
+      z-index: 1000;
+    }
+
+    header h2 {
+      margin: 0;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+    }
+
+    header h2::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      background: turquoise;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      font-size: 15px;
+      color: #333;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .profile-pic {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 8px white;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin: 10px 0;
+    }
+
+    .about {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin: 30px 0;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 15px;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.3s;
+      color:white;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      transform: scale(1.1);
+    }
+
+    .resume { background: #b5e54c; }
+    .projects { background: #f6a623; }
+    .outreach { background: #60d4e0; }
+    .personal { background: #c7c7c7; }
+
+    section {
+      padding: 80px 20px;
+      text-align: center;
+      background:black;
+      margin: 30px auto;
+      border-radius: 12px;
+      max-width: 900px;
+      box-shadow: 0 4px 10px white;
+    }
+
+    section h2 {
+      font-size: 26px;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background:black;
+      padding: 20px 40px;
+      border-top: 1px solid #ddd;
+      font-size: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    footer a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h2>Mouni Tsavatapalli <span style="font-weight: normal; margin-left:10px;">Web Developer</span></h2>
+    <nav>
+      <a href="#resume">Resume</a>
+      <a href="#projects">Projects</a>
+      <a href="#outreach">Outreach</a>
+      <a href="#personal">Personal</a>
+    </nav>
+  </header>
+
+  <!-- Intro Section -->
+  <div class="container">
+    <img src="https://via.placeholder.com/220" alt="Profile" class="profile-pic">
+    <h1>Mouni Tsavatapalli</h1>
+    <p class="about">
+      I am a Engineering student at Sri Vasavi Engineering college in the stream of ECE Department. 
+      I am mostly talented in  frontend and learning backend and  data structuresand algorithms.
+    </p>
+
+    <div class="buttons">
+      <a href="#resume" class="btn resume">Resume</a>
+      <a href="#projects" class="btn projects">Projects</a>
+      <a href="#outreach" class="btn outreach">Outreach</a>
+      <a href="#personal" class="btn personal">Personal</a>
+    </div>
+  </div>
+
+  <!-- Resume Section -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <a href="resume.pdf">View Resume</a>
+  </section>
+
+  <!-- project Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <p>i created a small website for gym named as GYM FREAK in this project i used html css and javascript to apply styles and order and to interaction between gym trainers and leaners </p>
+  </section>
+
+  <!-- Outreach Section -->
+  <section id="outreach">
+    <h2>Outreach</h2>
+    <p>Showcase your public talks, science communication, workshops, or community contributions here.</p>
+  </section>
+
+  <!-- Personal Section -->
+  <section id="personal">
+    <h2>Personal</h2>
+    <p>My hobbies are playing badminton and watching movies and i am passionate about learning new technologies that helps for my future </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div>Email: mounitsavatapalli [at] gmail.com</div>
+    <div>GitHub: <a href="https://github.com/mounitsavatapalli/" target="_blank">https://github.com/mounitsavatapalli/</a></div>
+    <div style="flex-basis:100%; margin-top:10px; font-size:12px; text-align:center;">
+      © 2023 By Nicol Rider. Proudly created with Wix.com
+    </div>
+  </footer>
+
+</body>
+</html>
